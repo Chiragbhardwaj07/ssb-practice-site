@@ -1,6 +1,6 @@
-# SSB Practice: public pages
+# SSB+: public pages
 
-The privacy policy and support pages for the SSB Practice app, served
+The privacy policy and support pages for the SSB+ app, served
 with GitHub Pages.
 
 - Home: https://chiragbhardwaj07.github.io/ssb-practice-site/
